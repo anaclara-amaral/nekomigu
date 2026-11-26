@@ -1,5 +1,5 @@
 // Encomendas já entregues e o que os clientes disseram.
-// Aparecem no painel de Encomendas ("Já saíram da caixa" e "Quem recebeu, conta").
+// Aparecem no painel de Encomendas ("Já saíram do caldeirão" e "Quem recebeu, conta").
 //
 // COMO ADICIONAR UMA ENCOMENDA ENTREGUE
 //   1. Envie as fotos para a pasta "galeria" (de preferência quadradas; JPG, PNG ou WEBP).
