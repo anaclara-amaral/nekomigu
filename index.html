@@ -481,7 +481,7 @@ html.banner-post .missao-info{margin-top:18px}
           <p class="det-desc" id="detDesc" hidden></p>
           <span class="selo-vendido" id="detVendido" hidden>Vendido</span>
           <span class="det-selo" id="detSelo" hidden></span>
-          <a class="acao principal" id="detPix" target="_blank" rel="noopener">Comprar direto no Pix ▶</a>
+          <a class="acao principal" id="detPix" target="_blank" rel="noopener">Comprar no WhatsApp ▶</a>
           <a class="acao" id="detComprar" target="_blank" rel="noopener">Comprar na OLX ▶</a>
           <p class="detalhe-nota" id="detNota"></p>
           <p class="det-duvida" id="detDuvidaP"><span id="detDuvidaTxt">Ficou com dúvida?</span> <a id="detWhats" target="_blank" rel="noopener">Pergunte no WhatsApp</a></p>
@@ -1317,12 +1317,12 @@ function mostraProduto(i, empurra) {
   const pix = document.getElementById('detPix'), podePix = !p.vendido && (window.NEKOMIGU || {}).compraDiretaPix !== false;
   comprar.hidden = !pode;
   if (pode) { comprar.href = p.link; comprar.textContent = (/olx\./.test(p.link) ? 'Comprar na OLX' : 'Comprar no anúncio') + ' ▶'; }
-  // sem o Pix, o anúncio volta a ser o botão principal
+  // sem a compra pelo WhatsApp, o anúncio volta a ser o botão principal
   comprar.classList.toggle('principal', pode && !podePix);
   pix.hidden = !podePix;
-  if (podePix) pix.href = whatsCom(`Oi! Quero comprar o ${p.nome} (${precoBR(p.preco)}) direto, pagando no Pix.`);
+  if (podePix) pix.href = whatsCom(`Oi! Quero comprar o ${p.nome} (${precoBR(p.preco)}) direto com vocês.`);
   const notas = [];
-  if (podePix) notas.push('No Pix, a compra é combinada pelo WhatsApp, direto com a gente.');
+  if (podePix) notas.push('No WhatsApp, a compra é combinada direto com a gente.');
   if (pode) notas.push((/olx\./.test(p.link) ? 'Na OLX' : 'No anúncio') + ', a compra acontece pela plataforma.');
   const nota = document.getElementById('detNota'); nota.textContent = notas.join(' '); nota.hidden = !notas.length;
   const w = document.getElementById('detWhats');

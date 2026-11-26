@@ -18,7 +18,7 @@ Tudo o que muda com o tempo fica em dois arquivos. Não é preciso mexer no `ind
 - **Agenda** aberta ou fechada (`encomendasAbertas: true/false`)
 - **Tabela de preços** por tamanho, **prazo** e **forma de pagamento**
 - **Próximo evento**: nome, data (`AAAA-MM-DD`), local, mesa e link. O cartão some sozinho depois do evento
-- **Pix direto** na ficha do produto (`compraDiretaPix: true/false`)
+- **Comprar no WhatsApp** na ficha do produto (`compraDiretaPix: true/false`)
 - **Contador de cliques** (Umami): cole o "Website ID" em `umamiId`
 
 ### `produtos.js`: vitrine da pronta entrega

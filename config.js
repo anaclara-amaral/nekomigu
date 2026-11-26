@@ -25,7 +25,7 @@ window.NEKOMIGU = {
   // WhatsApp de encomendas: só números, com 55 + DDD + número (exemplo: "5511900000000")
   whatsapp: "5513997724207",
 
-  // Na ficha do produto, mostrar o botão "Comprar direto no Pix" (vai ao WhatsApp)? true ou false
+  // Na ficha do produto, mostrar o botão "Comprar no WhatsApp"? true ou false
   compraDiretaPix: true,
 
   // Link da pronta entrega (perfil da OLX ou outra loja)
