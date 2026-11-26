@@ -247,6 +247,39 @@ button.produto{font:inherit;text-align:left;border:0;padding:0;cursor:pointer;wi
 .produto.vendido .preco{color:var(--texto-2);text-decoration:line-through}
 .produto .selo-vendido{margin-top:auto;text-align:center;padding:5px 6px;color:#ff6f99;font-size:18px;box-shadow:inset 0 0 0 2px #4a2440}
 .painel-rodape a{color:var(--lilas)}
+/* sobre nós: foto do grupo e cartões de personagem (estilo grupo de RPG) */
+.nos-foto{margin:0 0 14px}
+.nos-foto img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;box-shadow:0 -3px 0 0 var(--borda),0 3px 0 0 var(--borda),-3px 0 0 0 var(--borda),3px 0 0 0 var(--borda)}
+.nos-foto figcaption{margin-top:8px;color:var(--texto-2);font-size:16px;text-align:center}
+.grupo{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:14px}
+.membro{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;padding:10px 12px 10px 10px;background:var(--painel);
+  box-shadow:0 -3px 0 0 var(--borda),0 3px 0 0 var(--borda),-3px 0 0 0 var(--borda),3px 0 0 0 var(--borda)}
+.membro img,.membro canvas{display:block;width:84px;height:84px;object-fit:cover;box-shadow:0 0 0 3px var(--lilas)}
+.membro canvas{background:#2e1f4c}
+.membro div{min-width:0}
+.membro strong{display:block;font-weight:400;font-size:25px;line-height:1.05;color:var(--lilas-claro)}
+.membro .classe{display:block;color:var(--ouro);font-size:17px;letter-spacing:.04em}
+.painel .membro p{margin-top:3px;color:var(--texto-2);font-size:19px;line-height:1.2}
+#nosGaleria{display:block;margin:16px auto 0}
+/* encomendas entregues e depoimentos (galeria.js) */
+.galeria{list-style:none;margin:0 0 6px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.obra{display:flex;flex-direction:column;min-width:0;background:var(--painel);
+  box-shadow:0 -3px 0 0 var(--borda),0 3px 0 0 var(--borda),-3px 0 0 0 var(--borda),3px 0 0 0 var(--borda)}
+.obra > img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#0f0a1c}
+.obra .info{padding:8px 10px 10px}
+.obra strong{display:block;font-weight:400;font-size:19px;line-height:1.15;color:var(--lilas-claro)}
+.obra .fandom{display:block;color:var(--texto-2);font-size:16px;line-height:1.15}
+.obra-minis{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.obra-minis button{padding:0;border:0;background:none;cursor:pointer;box-shadow:0 0 0 2px var(--borda)}
+.obra-minis button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--lilas)}
+.obra-minis button:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
+.obra-minis img{display:block;width:34px;height:34px;object-fit:cover}
+.depoimentos{list-style:none;margin:6px 0 6px;padding:0;display:grid;gap:22px}
+.depo{position:relative;padding:16px 14px 11px;background:#0f0a1c;
+  box-shadow:0 -3px 0 0 var(--lilas-claro),0 3px 0 0 var(--lilas-claro),-3px 0 0 0 var(--lilas-claro),3px 0 0 0 var(--lilas-claro),inset 0 0 0 3px #2c1f48}
+.depo .quem{position:absolute;top:-13px;left:12px;padding:1px 8px;background:#120c20;color:var(--ouro);font-size:15px;letter-spacing:.12em;box-shadow:0 0 0 2px #7a5a9e}
+.painel .depo p{font-size:20px;line-height:1.3;color:var(--texto)}
+.depo .sobre{display:block;margin-top:5px;color:var(--texto-2);font-size:16px}
 
 /* modo banner (?banner=story ou ?banner=post): gera as imagens do evento para o Instagram */
 html.banner,html.banner body{overflow:hidden}
@@ -319,6 +352,7 @@ html.banner-post .missao-info{margin-top:18px}
     <a class="botao principal" href="https://wa.me/5513997724207" id="botaoEncomendas" data-whatsapp target="_blank" rel="noopener"><canvas data-logo="encomenda" width="18" height="18" aria-hidden="true"></canvas><span><strong>Encomendas</strong><em id="descEncomendas">Personagens, pets e pessoas · agenda aberta</em></span></a>
     <a class="botao" href="https://www.olx.com.br/perfil/ana-clara-26ebb317" id="linkProntaEntrega" target="_blank" rel="noopener"><canvas data-logo="pronta" width="18" height="18" aria-hidden="true"></canvas><span><strong>Pronta entrega</strong><em id="descPronta">Fofuras prontas na OLX</em></span></a>
     <a class="botao" href="#lavar" id="abrirLavar" aria-haspopup="dialog"><canvas data-logo="lavar" width="18" height="18" aria-hidden="true"></canvas><span><strong>Como lavar seu amigurumi</strong><em>Cuidados para durar anos</em></span></a>
+    <a class="botao" href="#nos" id="abrirNos" aria-haspopup="dialog"><canvas data-logo="nos" width="18" height="18" aria-hidden="true"></canvas><span><strong>Sobre nós</strong><em>A família por trás da gata</em></span></a>
   </nav>
 
   <section class="missao" id="missao" aria-labelledby="missao-titulo" hidden>
@@ -435,6 +469,15 @@ html.banner-post .missao-info{margin-top:18px}
         <span><strong>Pessoas</strong>Casais, família, quem você ama ou seu famoso favorito.</span></a></li>
     </ul>
 
+    <div id="galeriaBloco" hidden>
+      <h3 class="etapa">Já saíram da caixa</h3>
+      <ul class="galeria" id="galeria" aria-label="Encomendas já entregues"></ul>
+    </div>
+    <div id="depoBloco" hidden>
+      <h3 class="etapa">Quem recebeu, conta</h3>
+      <ul class="depoimentos" id="depoimentos"></ul>
+    </div>
+
     <h3 class="etapa">Como funciona</h3>
     <ol class="passos">
       <li><strong>Escolha quem vai virar amigurumi</strong>Um personagem, seu pet ou alguém especial. Mande fotos ou imagens de referência.</li>
@@ -492,8 +535,44 @@ html.banner-post .missao-info{margin-top:18px}
   </div>
 </div>
 
+<div class="painel" id="nos" role="dialog" aria-modal="true" aria-labelledby="nos-titulo" hidden>
+  <div class="painel-papel" tabindex="-1">
+    <div class="painel-topo">
+      <canvas data-logo="nos" width="18" height="18" aria-hidden="true"></canvas>
+      <div>
+        <span class="painel-eyebrow">Sobre nós</span>
+        <h2 id="nos-titulo">O grupo do Nekomigu</h2>
+      </div>
+      <button type="button" class="fechar" aria-label="Fechar">✕</button>
+    </div>
+    <figure class="nos-foto">
+      <img src="nos/grupo.webp" width="960" height="720" loading="lazy" alt="Isabel e Clara sorrindo atrás da mesa do Nekomigu em um evento geek, cheia de amigurumis">
+      <figcaption>Isabel e Clara na nossa mesa de evento</figcaption>
+    </figure>
+    <p class="painel-intro">Somos uma família de fãs que transforma linha em personagem. Cada peça é feita à mão, ponto a ponto, e a gente adora encontrar quem também é fã nos eventos geek.</p>
+
+    <h3 class="etapa">O grupo</h3>
+    <ul class="grupo">
+      <li class="membro">
+        <img src="nos/isabel.webp" width="480" height="480" loading="lazy" alt="Isabel segurando a gata bruxa de amigurumi">
+        <div><strong>Isabel</strong><span class="classe">Classe: Mestra das linhas</span><p>Agulha na mão e paciência infinita.</p></div>
+      </li>
+      <li class="membro">
+        <img src="nos/clara.webp" width="480" height="480" loading="lazy" alt="Clara segurando a gata bruxa de amigurumi">
+        <div><strong>Clara</strong><span class="classe">Classe: Bruxa das encomendas</span><p>Transforma o seu pedido em personagem.</p></div>
+      </li>
+      <li class="membro">
+        <canvas id="caraGata" width="40" height="40" aria-hidden="true"></canvas>
+        <div><strong>A gata</strong><span class="classe">Classe: Mascote</span><p>Guarda a caixa, testa os novelos e dorme no serviço.</p></div>
+      </li>
+    </ul>
+    <button type="button" class="voltar-vitrine" id="nosGaleria" hidden>Ver encomendas que já entregamos ▶</button>
+  </div>
+</div>
+
 <script src="config.js"></script>
 <script src="produtos.js"></script>
+<script src="galeria.js"></script>
 <script>
 /* informações variáveis: vêm do config.js (se ele faltar ou tiver erro, ficam os valores escritos na página) */
 (() => {
@@ -683,6 +762,28 @@ const LOGOS = {
       px(c, x, y, col);
     }
     [[5,8],[11,4]].forEach(([x,y]) => px(c, x, y, '#ffffff'));
+  },
+  nos(c) {   // coração com o chapéu de bruxa da gata
+    for (let y=0;y<18;y++) for (let x=0;x<18;x++) if (rr(x+.5,y+.5,9,9,9,4.5) <= 0) px(c, x, y, '#2e1f4c');
+    const COR = { P:'#9a5ad0', p:'#6a3a96', G:'#f2c94c', R:'#ff6f99', r:'#d84a78', W:'#ffc2d4' };
+    ["..................",
+     "...........P......",
+     "..........PP......",
+     ".........PPP......",
+     "........PPPp......",
+     ".......PPPPp......",
+     "......GGGGGGG.....",
+     "...PPPPPPPPPPPPp..",
+     "...RRRRR...RRRRR..",
+     "..RRRRRRRRRRRRRRR.",
+     "..RWRRRRRRRRRRRRr.",
+     "..RRRRRRRRRRRRRRr.",
+     "...RRRRRRRRRRRRr..",
+     "....RRRRRRRRRRr...",
+     ".....RRRRRRRRr....",
+     "......RRRRRRr.....",
+     ".......RRRRr......",
+     ".........R........"].forEach((r, y) => [...r].forEach((ch, x) => { if (COR[ch]) px(c, x, y, COR[ch]); }));
   }
 };
 document.querySelectorAll('canvas[data-logo]').forEach(cv => LOGOS[cv.dataset.logo](cv.getContext('2d')));
@@ -830,6 +931,7 @@ const NOVELOS = [
   const fx = f.getContext('2d'); fx.imageSmoothingEnabled = false; fx.drawImage(c, 0, 0, 64, 64);
   let l = document.querySelector('link[rel="icon"]'); if (!l) { l = document.createElement('link'); l.rel = 'icon'; document.head.appendChild(l); }
   l.type = 'image/png'; l.href = f.toDataURL('image/png');
+  const cg = document.getElementById('caraGata'); if (cg) cg.getContext('2d').drawImage(c, 0, 0);   // retrato da gata no "Sobre nós"
 })();
 
 /* ---------- cena ---------- */
@@ -1388,6 +1490,62 @@ document.getElementById('voltarVitrine').addEventListener('click', () => {
   be.href = '#encomenda'; be.removeAttribute('target'); be.removeAttribute('rel'); be.removeAttribute('data-whatsapp'); be.setAttribute('aria-haspopup', 'dialog');
 })();
 
+/* ---------- encomendas entregues e depoimentos (galeria.js) ---------- */
+let temGaleria = false;
+(() => {
+  const txt = v => typeof v === 'string' ? v.trim() : '';
+  const obras = (Array.isArray(window.NEKOMIGU_GALERIA) ? window.NEKOMIGU_GALERIA : [])
+    .filter(o => o && txt(o.nome) && Array.isArray(o.fotos) && o.fotos.some(f => txt(f)));
+  const ul = document.getElementById('galeria');
+  for (const o of obras) {
+    const fotos = o.fotos.map(txt).filter(Boolean), nome = txt(o.nome), fandom = txt(o.fandom);
+    const li = document.createElement('li'); li.className = 'obra';
+    const capa = document.createElement('img');
+    capa.src = fotos[0]; capa.width = capa.height = 720; capa.loading = 'lazy';
+    capa.alt = 'Amigurumi de ' + nome + (fandom ? ' (' + fandom + ')' : '') + ' feito por encomenda';
+    const info = document.createElement('div'); info.className = 'info';
+    const s = document.createElement('strong'); s.textContent = nome; info.append(s);
+    if (fandom) { const f = document.createElement('span'); f.className = 'fandom'; f.textContent = fandom; info.append(f); }
+    if (fotos.length > 1) {
+      const m = document.createElement('div'); m.className = 'obra-minis';
+      fotos.forEach((f, k) => {
+        const b = document.createElement('button'); b.type = 'button';
+        b.setAttribute('aria-label', nome + ': foto ' + (k+1) + ' de ' + fotos.length); b.setAttribute('aria-pressed', String(k === 0));
+        const im = document.createElement('img'); im.src = f; im.alt = ''; im.loading = 'lazy'; b.append(im);
+        b.addEventListener('click', () => {
+          capa.src = f; m.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+          conta('galeria-' + semAcento(nome));
+        });
+        m.append(b);
+      });
+      info.append(m);
+    }
+    li.append(capa, info); ul.append(li);
+  }
+  temGaleria = obras.length > 0;
+  document.getElementById('galeriaBloco').hidden = !temGaleria;
+
+  const depos = (Array.isArray(window.NEKOMIGU_DEPOIMENTOS) ? window.NEKOMIGU_DEPOIMENTOS : []).filter(d => d && txt(d.texto));
+  const ud = document.getElementById('depoimentos');
+  for (const d of depos) {
+    const li = document.createElement('li'); li.className = 'depo';
+    const q = document.createElement('span'); q.className = 'quem'; q.textContent = 'CLIENTE';
+    const p = document.createElement('p'); p.textContent = '“' + txt(d.texto) + '”';
+    li.append(q, p);
+    if (txt(d.sobre)) { const s = document.createElement('span'); s.className = 'sobre'; s.textContent = 'sobre ' + txt(d.sobre); li.append(s); }
+    ud.append(li);
+  }
+  document.getElementById('depoBloco').hidden = !depos.length;
+
+  // no "Sobre nós", um atalho para as encomendas entregues
+  const ng = document.getElementById('nosGaleria');
+  ng.hidden = !temGaleria;
+  ng.addEventListener('click', () => {
+    abrirPainel('encomenda');
+    document.getElementById('galeriaBloco').scrollIntoView({ block: 'start' });
+  });
+})();
+
 /* ---------- próximo evento: cartão "Próxima missão" (config.js → evento) ---------- */
 let eventoHoje = null, temEvento = false;
 (() => {
@@ -1445,6 +1603,8 @@ const PAINEIS = {
 };
 PAINEIS.encomenda = { el: document.getElementById('encomenda'), botao: document.getElementById('botaoEncomendas'),
            aoFechar: ['Quando quiser, é só chamar. ✦'] };
+PAINEIS.nos = { el: document.getElementById('nos'), botao: document.getElementById('abrirNos'),
+           aoFechar: ['Agora você conhece o grupo. ✦', 'A mais importante sou eu, claro.'] };
 if (temVitrine) PAINEIS.vitrine = { el: document.getElementById('vitrine'), botao: document.getElementById('linkProntaEntrega'),
            aoFechar: ['Achou seu favorito? ✦', 'Se não achou, a gente faz por encomenda.'] };
 let aberto = null, voltarFoco = null;
@@ -1453,6 +1613,7 @@ function opcoesDaGata() {
   if (PAINEIS.vitrine) o.push(['Ver o que está pronto', () => abrirPainel('vitrine')]);
   o.push(['Quero encomendar', () => abrirPainel('encomenda')]);
   o.push(['Como cuidar do meu amigurumi', () => abrirPainel('lavar')]);
+  o.push(['Quem são vocês?', () => abrirPainel('nos')]);
   if (temEvento) o.push(['Onde encontrar vocês', () => { const m = document.getElementById('missao'); m.scrollIntoView({ behavior: reduz ? 'auto' : 'smooth', block: 'center' }); conta('gata-menu-evento'); }]);
   return o;
 }
