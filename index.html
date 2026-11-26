@@ -1142,9 +1142,12 @@ function desenhaGata(t) {
   if (GT.lugar === 'caixa') {
     const af = afunda();
     if (!GT.dorme && GT.esconde <= 0) g.drawImage(RABOS[GT.rabo], CX+20, CY-8);
+    // o que desce abaixo da boca da caixa fica dentro dela: recorta pela abertura (senão a aba do chapéu e o fim da cabeça vazam pelos lados e por baixo)
+    g.save(); g.beginPath(); g.rect(0, 0, W, CY+1); g.rect(CX+1, CY+1, 24, 16); g.clip();
     g.drawImage(GATA, SX-PAD+jit, SY-TOPO+af);
     const o = { x: SX+1+8+jit, y: SY+1+18+af };
     olhos(o.x, o.y, ...mira(o.x, o.y), modo, GT.mia > 0);
+    g.restore();
     caixaFrente();
     if (!GT.dorme && GT.esconde <= 0) { g.drawImage(PATA, CX+6, CY+3); g.drawImage(PATA, CX+15, CY+3); }
     return;
