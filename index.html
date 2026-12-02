@@ -124,6 +124,7 @@ footer .costura{margin:0 auto}
 .selos li{display:flex;align-items:center;gap:8px;padding:5px 12px;background:var(--painel);color:var(--texto);
   box-shadow:0 -2px 0 0 var(--borda),0 2px 0 0 var(--borda),-2px 0 0 0 var(--borda),2px 0 0 0 var(--borda)}
 .selos svg{height:16px;width:auto;flex:0 0 auto}
+.selos svg.vassoura{height:18px}   /* 1 px de tela por pixel do desenho do jogo */
 .direitos{font-size:16px;color:var(--texto-2)}
 .som{position:fixed;z-index:5;top:calc(12px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));display:flex;align-items:center;gap:8px;padding:7px 11px;background:var(--painel);color:var(--lilas-claro);font:400 19px var(--f-pixel);letter-spacing:.04em;border:0;cursor:pointer;
   box-shadow:0 -3px 0 0 var(--borda),0 3px 0 0 var(--borda),-3px 0 0 0 var(--borda),3px 0 0 0 var(--borda),0 6px 0 0 #05030a}
@@ -386,7 +387,7 @@ html.banner-post .missao-info{margin-top:18px}
     <canvas class="costura" width="61" height="7" aria-hidden="true"></canvas>
     <p class="lema">Feito de fã para fã <svg class="coracao" viewBox="0 0 7 6" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff6f99" d="M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z"/><path fill="#ffc2d4" d="M1 1h1v1H1z"/></svg></p>
     <ul class="selos">
-      <li><svg viewBox="0 0 11 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#e0b25a" d="M0 3h3v3H0zM1 2h2v1H1z"/><path fill="#b0822e" d="M0 5h2v1H0z"/><path fill="#7a3aa6" d="M3 3h1v3H3z"/><path fill="#9a6a3e" d="M4 4h7v1H4z"/><path fill="#c99a52" d="M6 1h3v3H6z"/><path fill="#f1e3bd" d="M7 1h1v3H7z"/><path fill="#c9a8ff" d="M0 0h1v1H0zM9 6h1v1H9z"/></svg>Envio para todo o Brasil</li>
+      <li><svg class="vassoura" viewBox="0 0 62 18" shape-rendering="crispEdges" aria-hidden="true"><path fill="#8a5a34" d="M52 7h7v1H52zM41 8h11v1H41zM27 9h12v1H27zM20 10h7v1H20z"/><path fill="#a8783a" d="M39 2h2v1H39zM39 3h2v1H39zM39 5h2v1H39zM39 6h2v1H39zM39 7h2v1H39zM39 8h2v1H39z"/><path fill="#b07a48" d="M52 8h7v1H52zM39 9h13v1H39zM27 10h12v1H27zM20 11h7v1H20z"/><path fill="#5a3a20" d="M59 7h1v1H59zM59 8h1v1H59z"/><path fill="#6b2f8f" d="M17 8h1v1H17zM19 8h1v1H19zM17 9h1v1H17zM19 9h1v1H19zM17 10h1v1H17zM19 10h1v1H19zM17 11h1v1H17zM19 11h1v1H19zM17 12h1v1H17zM19 12h1v1H19z"/><path fill="#9a5ac0" d="M18 8h1v1H18zM18 9h1v1H18zM18 10h1v1H18zM18 11h1v1H18zM18 12h1v1H18z"/><path fill="#c99640" d="M2 4h6v1H2zM1 8h13v1H1zM15 8h2v1H15zM3 12h11v1H3zM15 12h2v1H15zM2 16h6v1H2z"/><path fill="#ecc56a" d="M1 5h10v1H1zM3 9h11v1H3zM15 9h2v1H15zM2 13h12v1H2zM1 17h5v1H1z"/><path fill="#a87a2a" d="M2 2h1v1H2zM3 6h10v1H3zM2 10h12v1H2zM15 10h2v1H15zM1 14h12v1H1z"/><path fill="#ddb05a" d="M3 3h3v1H3zM2 7h12v1H2zM1 11h13v1H1zM15 11h2v1H15zM3 15h8v1H3z"/><path fill="#8a5a26" d="M14 7h1v1H14zM14 8h1v1H14zM14 9h1v1H14zM14 10h1v1H14zM14 11h1v1H14zM14 12h1v1H14zM14 13h1v1H14z"/><path fill="#c9a8ff" d="M1 0h1v1H1zM0 1h3v1H0zM1 2h1v1H1zM61 2h1v1H61z"/><path fill="#ddb168" d="M32 1h4v1H32zM37 1h4v1H37z"/><path fill="#c99a52" d="M32 2h4v1H32zM37 2h2v1H37zM32 3h4v1H32zM37 3h2v1H37zM32 5h4v1H32zM37 5h2v1H37zM32 6h4v1H32zM37 6h2v1H37zM32 7h4v1H32zM37 7h2v1H37zM32 8h4v1H32zM37 8h2v1H37z"/><path fill="#f1e3bd" d="M35 0h1v1H35zM37 0h1v1H37zM36 1h1v1H36zM36 2h1v1H36zM36 3h1v1H36zM32 4h9v1H32zM36 5h1v1H36zM36 6h1v1H36zM36 7h1v1H36zM36 8h1v1H36z"/></svg>Envio para todo o Brasil</li>
       <li id="seloEvento"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ecdfff" d="M0 1h8v7H0z"/><path fill="#ff6f99" d="M0 1h8v2H0z"/><path fill="#16102a" d="M2 0h1v2H2zM5 0h1v2H5z"/><path fill="#7a5a9e" d="M1 4h2v1H1zM4 4h2v1H4zM1 6h2v1H1z"/><path fill="#f2c94c" d="M4 6h2v1H4z"/></svg><span id="txtEvento">Próximo evento: SVCG 2027</span></li>
       <li id="seloEncomendas"><svg viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#e6a3db" d="M2 0h3v1H2zM1 1h5v1H1zM0 2h7v3H0zM1 5h5v1H1zM2 6h3v1H2z"/><path fill="#a85ca0" d="M1 2h1v1H1zM3 1h1v2H3zM2 3h1v1H2zM4 3h2v1H4zM5 2h1v1H5zM3 4h1v2H3z"/></svg><span id="txtEncomendas">Encomendas abertas</span></li>
     </ul>
@@ -1034,10 +1035,16 @@ function desenhaAbobora(t) {
   for (let i=-3;i<=3;i++) px(g, x+i, cy+2, i%2 ? f : '#5a2a10');
   px(g,x-3,cy+1,f); px(g,x+3,cy+1,f);
 }
+/* a vassoura da gata, a mesma do jogo (cabo 38, palha 16 em leque, amarração roxa): em pé, descansando atrás da caixa, no canto esquerdo */
 function desenhaVassoura() {
-  linha(g, CX-4, 40, CX-9, 62, '#8a5a34'); linha(g, CX-3, 41, CX-8, 62, '#b07a48');
-  rc(g, CX-11, 62, 5, 2, '#6b2f8f');
-  for (let j=0;j<6;j++) { const w = 5 + Math.floor(j*.8); for (let i=0;i<w;i++) px(g, CX-9 - Math.floor(w/2) + i - Math.floor(j*.25), 64+j, (i+j)%3===0 ? '#a87a2a' : '#ddb05a'); }
+  const cabo = 38, palha = 16, abre = 8, PALHA = ['#a87a2a', '#ddb05a', '#c99640', '#ecc56a'];
+  const x = CX - 7, baixo = CHAO, topoPalha = baixo - palha + 1;
+  linha(g, x + 2, topoPalha - 3 - cabo, x, topoPalha - 3, '#8a5a34'); linha(g, x + 3, topoPalha - 3 - cabo, x + 1, topoPalha - 3, '#b07a48');
+  rc(g, x - 2, topoPalha - 3, 5, 3, '#6b2f8f'); rc(g, x - 2, topoPalha - 2, 5, 1, '#9a5ac0');
+  for (let j = 0; j < palha; j++) {
+    const k = j / (palha - 1), w = Math.round(1.5 + (abre - 1.5) * Math.pow(k, 0.8));
+    for (let i = -w; i <= w + 1; i++) { if (j === palha - 1 && (i * 5 + 7) % 3 === 0) continue; px(g, x + i, topoPalha + j, j === 2 ? '#8a5a26' : PALHA[((i % 4) + 4) % 4]); }
+  }
 }
 function desenhaNovelo() {
   g.drawImage(NOVELOS[((Math.floor(NOV.giro/3) % 2) + 2) % 2], Math.round(NOV.x-4), CHAO-8);
