@@ -911,10 +911,6 @@ function bote(cauda, pata) {
   return esp(G);
 }
 const BOTE = [0,1].map(c => [0,1,2].map(p => bote(c, p)));
-const RABOS = [
-  ["..KK..",".K..K.",".K....","..K...","..KK..","...KK.","....KK"],
-  ["...KK.","..K..K","..K...","..K...","..KK..","...KK.","....KK"]
-].map(r => sprite(r, PAL, { contorno: CONTORNO }));
 const PATA = sprite(["KKK","KKK"], PAL, { contorno: CONTORNO });
 const NOVELOS = [
   ["..ABA..",".BAABA.","ABBAABA","AABBAAB","BAABBAA",".AABBA.","..ABA.."],
@@ -1249,7 +1245,6 @@ function desenhaGata(t) {
   }
   if (GT.lugar === 'caixa') {
     const af = afunda();
-    if (!GT.dorme && GT.esconde <= 0) g.drawImage(RABOS[GT.rabo], CX+20, CY-8);
     // o que desce abaixo da boca da caixa fica dentro dela: recorta pela abertura (senão a aba do chapéu e o fim da cabeça vazam pelos lados e por baixo)
     g.save(); g.beginPath(); g.rect(0, 0, W, CY+1); g.rect(CX+1, CY+1, 24, 16); g.clip();
     g.drawImage(GATA, SX-PAD+jit, SY-TOPO+af);
