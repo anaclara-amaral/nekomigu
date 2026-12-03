@@ -20,10 +20,11 @@
 <link rel="canonical" href="https://anaclara-amaral.github.io/nekomigu/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=DotGothic16&display=swap">
+<link rel="preload" href="fontes/jersey-10.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* fontes no próprio site (licença OFL em fontes/): Jersey 10 (latim) e DotGothic16 só com ねこミグ */
+@font-face{font-family:"Jersey 10";font-style:normal;font-weight:400;font-display:swap;src:url(fontes/jersey-10.woff2) format("woff2")}
+@font-face{font-family:"DotGothic16";font-style:normal;font-weight:400;font-display:swap;src:url(fontes/dotgothic16-nekomigu.woff2) format("woff2");unicode-range:U+3053,U+306D,U+30B0,U+30DF}
 /* Layout: coluna estreita e centrada — cena pequena (caldeirão + gata na caixa) solta sobre o céu, nome, divisor de costura, diálogo e pilha de botões. Visual único noturno, Halloween o ano todo. */
 :root{
   --ceu-1:#0d0818;
@@ -1685,7 +1686,7 @@ document.addEventListener('click', e => {
 /* ---------- laço ---------- */
 if (BANNER) { GT.prox = 1e9; S.mira = { x: SX + 13, y: SY + 40 }; }
 else if (eventoHoje) fala([`Hoje estamos no <b>${escHTML(eventoHoje)}</b>! ✦`, 'Procure a nossa mesa no Artist Alley.', 'O que você procura hoje?'], true);
-else fala(['Boas-vindas ao <b>Nekomigu</b>! ✦', 'Eu cuido do caldeirão onde nascem os amigurumis.', 'O que você procura hoje?'], true);
+else fala(['Boas-vindas à <b>Nekomigu</b>! ✦', 'Eu cuido do caldeirão onde nascem os amigurumis.', 'O que você procura hoje?'], true);
 let antes = performance.now();
 function quadro(agora) {
   const dt = Math.min(.05, (agora - antes) / 1000); antes = agora; S.t += dt; const t = S.t;

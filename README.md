@@ -36,9 +36,12 @@ Tudo o que muda com o tempo fica em dois arquivos. Não é preciso mexer no `ind
 
 - `og.png`: imagem que aparece ao compartilhar o link (1200×630).
 - `favicon.png` e `apple-touch-icon.png`: ícone da aba e da tela inicial do celular.
+- Pasta `fontes`: as fontes da página, guardadas aqui mesmo (não dependem do Google Fonts).
 
 ## Direitos
 
 © 2026 Nekomigu. Todos os direitos reservados.
 A gata da crocheteira, a arte da página e o código são da Nekomigu e não podem ser reutilizados sem autorização.
 Os logos das redes sociais pertencem às respectivas empresas e aparecem só como link para os nossos perfis.
+
+As fontes não são da Nekomigu: [Jersey 10](https://github.com/scfried/soft-type-jersey) (The Soft Type Project Authors) e [DotGothic16](https://github.com/fontworks-fonts/DotGothic16) (The DotGothic16 Project Authors, só as letras de ねこミグ), ambas sob a SIL Open Font License 1.1; as licenças estão em `fontes/`.
