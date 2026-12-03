@@ -1,6 +1,6 @@
 # Nekomigu
 
-Página do **Nekomigu**: amigurumis geek & pop, feitos de fã para fã.
+Página da **Nekomigu**: amigurumis geek & pop, feitos de fã para fã.
 Personagens, pets e pessoas sob encomenda, pronta entrega e o guia de cuidados, com a gata da crocheteira cuidando do caldeirão.
 
 Endereço: **https://anaclara-amaral.github.io/nekomigu/**
@@ -40,5 +40,5 @@ Tudo o que muda com o tempo fica em dois arquivos. Não é preciso mexer no `ind
 ## Direitos
 
 © 2026 Nekomigu. Todos os direitos reservados.
-A gata da crocheteira, a arte da página e o código são do Nekomigu e não podem ser reutilizados sem autorização.
+A gata da crocheteira, a arte da página e o código são da Nekomigu e não podem ser reutilizados sem autorização.
 Os logos das redes sociais pertencem às respectivas empresas e aparecem só como link para os nossos perfis.

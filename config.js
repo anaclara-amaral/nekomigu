@@ -1,4 +1,4 @@
-// Informações do Nekomigu que mudam com o tempo.
+// Informações da Nekomigu que mudam com o tempo.
 // Edite só o que está entre aspas, ou troque true/false. Mantenha as vírgulas no fim de cada linha.
 // Depois de salvar, é só recarregar a página.
 
